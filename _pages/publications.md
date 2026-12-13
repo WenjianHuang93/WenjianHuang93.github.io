@@ -6,15 +6,17 @@ redirect_from:
   - /md/
   - /markdown.html
 ---
+### 2027
+
+Jinglong Yang, Yichen Wu, Jun Cen, **Wenjian Huang**, Hong Wang, Jianguo Zhang. Continual Learning for Segment Anything Model Adaptation [J]. <i>Pattern Recognition</i>, 2027, 185: 115336. [[Paper]](https://www.sciencedirect.com/science/article/pii/S0031320326022995)[[Code]](https://github.com/yangjl1215/CoSAM)
+
 ### 2026
 
 Yuchen Bao, Yiting Wang, **Wenjian Huang**, Haowei Wang, Shen Chen, Taiping Yao, Shouhong Ding, Jianguo Zhang. TripleFDS: Triple Feature Disentanglement and Synthesis for Scene Text Editing [C]. <i>AAAI</i>, 2026. [[Paper]](https://arxiv.org/abs/2511.13399) [[Code]](https://github.com/yusenbao01/TripleFDS)
 
 Jinglong Yang, Jiaxuan He, **Wenjian Huang**, Zhan Zhuang, Jianguo Zhang. Curvature-Guided Mixing for MLLM Adaptation[C]. <i>ECCV</i>, 2026. [[Paper]](https://arxiv.org/pdf/2606.24963) [[Code]](https://github.com/zzsyjl/CGM-ECCV-2026)
 
-Jinglong Yang, Yichen Wu, Jun Cen, **Wenjian Huang**, Hong Wang, Jianguo Zhang. Continual Learning for Segment Anything Model Adaptation [J]. <i>Pattern Recognition</i>, 2026. to appear. [[Paper]](https://arxiv.org/abs/2412.06418)[[Code]](https://github.com/yangjl1215/CoSAM)
-
-Jinglong Yang, Penghui Zhou, Yipeng Zhang, Hao Wang, **Wenjian Huang**, Yifan Wu, Jianguo Zhang. VoidFormer: Mitigating Attention Distortion for Multimodal Learning Under Missing Modality [C]. <i>ICME</i>, 2026. to appear.
+Jinglong Yang, Penghui Zhou, Yipeng Zhang, Hao Wang, **Wenjian Huang**, Yifan Wu, Jianguo Zhang. VoidFormer: Mitigating Attention Distortion for Multimodal Learning Under Missing Modality [C]. <i>ICME</i>, 2026. [[Paper]](https://www.computer.org/csdl/proceedings-article/icme/2026/11790339/2lRBIEwwrcI).
 
 
 ### 2025
@@ -53,7 +55,7 @@ Jinglong Yang, Yichen Wu, Jun Cen, **Wenjian Huang**, Hong Wang, Jianguo Zhang. 
 
 ### 2023
 
-Chenming Li, Daoan Zhang, **Wenjian Huang**, Jianguo Zhang. Cross Contrastive Feature Perturbation for Domain Generalization[C]. <i>ICCV</i>, 2023.[[Paper]](https://openaccess.thecvf.com/content/ICCV2023/html/Li_Cross_Contrasting_Feature_Perturbation_for_Domain_Generalization_ICCV_2023_paper.html) [[Code]](https://github.com/hackmebroo/CCFP)
+Chenming Li, Daoan Zhang, **Wenjian Huang**, Jianguo Zhang. Cross Contrasting Feature Perturbation for Domain Generalization[C]. <i>ICCV</i>, 2023.[[Paper]](https://openaccess.thecvf.com/content/ICCV2023/html/Li_Cross_Contrasting_Feature_Perturbation_for_Domain_Generalization_ICCV_2023_paper.html) [[Code]](https://github.com/hackmebroo/CCFP)
 
 Guiping Cao, Shengda Luo, **Wenjian Huang**, Xiangyuan Lan, Dongmei Jiang, Yaowei Wang, Jianguo Zhang. Strip-MLP: Efficient Token Interaction for Vision MLP [C]. <i>ICCV</i>, 2023. [[Paper]](https://openaccess.thecvf.com/content/ICCV2023/html/Cao_Strip-MLP_Efficient_Token_Interaction_for_Vision_MLP_ICCV_2023_paper.html) [[Code]](https://github.com/Med-Process/Strip_MLP)
 
