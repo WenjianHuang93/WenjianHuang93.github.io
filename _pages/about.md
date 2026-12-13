@@ -28,10 +28,10 @@ Previously, I was a Postdoctoral Researcher in the Department of Computer Scienc
   - 🌟 Oct 2013: First Prize, Anhui Division, China Undergraduate Mathematical Contest in Modeling *(with Qingfeng Lou, Ruonan Zhou)*
     
 ## Work Experience
-- **Senior Researcher (equivalent to Research Assistant Professor)**, Research Institute of Trustworthy Autonomous Systems,  
+- **Research Assistant Professor**, Research Institute of Trustworthy Autonomous Systems,  
   Southern University of Science and Technology (2024 – Present)  
 
-- **Senior Researcher (equivalent to Research Assistant Professor)**, Department of Computer Science and Engineering,  
+- **Research Assistant Professor**, Department of Computer Science and Engineering,  
   Southern University of Science and Technology (2023 – Present)  
 
 - **Postdoctoral Fellow**, Department of Computer Science and Engineering,  
